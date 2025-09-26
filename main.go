@@ -11,8 +11,6 @@ import (
 	"github.com/joho/godotenv"
 
 	"github.com/bootdotdev/projects/getfeeds/internal/database"
-
-	_ "github.com/lib/pq"
 )
 
 type apiConfig struct {
